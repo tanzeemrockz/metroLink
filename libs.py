@@ -32,3 +32,9 @@ def cast_spell(spells, spell_id):
     r, g, b = spell["led"]
 
     return f"{r},{g},{b},{spell['rumble']}"
+
+def handle_cast(cast_samples, spells):
+    print(f"cast finished. {len(cast_samples)} samples.")
+    spell_id = 0
+    return cast_spell(spells, spell_id)
+
