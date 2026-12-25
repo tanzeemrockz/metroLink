@@ -1,4 +1,5 @@
 import libs 
+import bled
 
 spells = libs.load_spells()
 
