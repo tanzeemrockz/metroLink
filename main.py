@@ -1,0 +1,8 @@
+import libs 
+
+spells = libs.load_spells()
+
+print(spells)
+
+cmd = libs.cast_spell(spells, 0)
+print(f"BLE cmd: {cmd}")
