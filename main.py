@@ -7,3 +7,5 @@ print(spells)
 
 cmd = libs.cast_spell(spells, 0)
 print(f"BLE cmd: {cmd}")
+
+bled.asyncio.run(bled.bled_loop())
