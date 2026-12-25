@@ -1,9 +1,11 @@
+## BLED short for Bluetooth Low Energy Daemon (idk if it's even suitable lol)
+
 import asyncio
 from bleak import BleakClient, BleakScanner
 
 CNAME = "metroWand"
 NOTIFY_UUID = "abcd1234-1234-1234-1234-1234567890ab"
-CMD_UUID = "dcba43211234-1234-1234-1234-234567890ab"
+CMD_UUID = "dcba4321-1234-1234-1234-1234-1234567890ab"
 
 def on_notify(_sender, data: bytearray):
     print("Raw BLE: ", data.decode("utf8"))
