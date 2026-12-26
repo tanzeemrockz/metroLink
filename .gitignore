@@ -1,1 +1,5 @@
 .wakatime-project
+/dist
+/build
+/.venv
+/__pycache__
